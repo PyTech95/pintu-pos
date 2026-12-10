@@ -1,0 +1,14 @@
+{
+  "appId": "com.pytechdigital.pintu",
+  "appName": "Pintu POS",
+  "webDir": "www",
+  "server": {
+    "url": "https://pintu-pos.onrender.com",
+    "cleartext": false,
+    "errorPath": "index.html"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#1c1917"
+  }
+}
